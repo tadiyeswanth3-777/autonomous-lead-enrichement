@@ -1,0 +1,227 @@
+[
+  {
+    "company_name": "Postman",
+    "domain": "postman.com",
+    "company_overview": "Postman is a comprehensive collaboration platform for API development and lifecycle management that simplifies building, testing, mocking, and securing APIs. It empowers developers and AI agents to move from development to production faster with robust tools like context graphs, simulation, and secure access controls.",
+    "target_audience": [
+      "API developers",
+      "Enterprise engineering teams",
+      "Coding agents",
+      "API administrators",
+      "Product and technical leadership"
+    ],
+    "contact_points": [
+      {
+        "email": "info@postman.com",
+        "source_url": "https://www.postman.com/company/contact-us/"
+      },
+      {
+        "email": "info-jp@postman.com",
+        "source_url": "https://www.postman.com/company/contact-us/"
+      },
+      {
+        "email": "help@postman.com",
+        "source_url": "https://www.postman.com/company/contact-sales/"
+      },
+      {
+        "email": "accommodations@postman.com",
+        "source_url": "https://www.postman.com/company/careers/"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO and co-founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "source_url": "https://www.postman.com/company/press-media/",
+        "source_type": "website"
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "Co-founder",
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+        "source_url": "https://www.postman.com/company/press-media/",
+        "source_type": "website"
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Co-founder",
+        "linkedin_url": "https://in.linkedin.com/in/abhijitkane",
+        "source_url": "https://www.postman.com/company/press-media/",
+        "source_type": "website"
+      }
+    ],
+    "confidence_score": 1.0,
+    "pages_analyzed": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/company/careers/",
+      "https://www.postman.com/company/press-media/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/pricing/get-started-postman-plans/"
+    ],
+    "processing_status": "success",
+    "errors": [],
+    "token_usage": {
+      "input_tokens": 8358,
+      "output_tokens": 770
+    },
+    "model_name": "gemini-3.5-flash-lite",
+    "estimated_cost_usd": 0.0,
+    "cost_is_estimated": true,
+    "pages_failed": 0,
+    "processing_time_seconds": 60.13
+  },
+  {
+    "company_name": "Supabase",
+    "domain": "supabase.com",
+    "company_overview": "Supabase provides an open-source Postgres development platform offering built-in authentication, instant APIs, edge functions, storage, and vector embeddings. It helps developers and enterprises build and scale production-grade applications rapidly with secure, enterprise-ready infrastructure.",
+    "target_audience": [
+      "Developers",
+      "API developers",
+      "Enterprise engineering teams",
+      "AI builders",
+      "Startups"
+    ],
+    "contact_points": [
+      {
+        "email": "legal@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "privacy@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "abuse@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "security@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "help-events@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Tracy Lane",
+        "role": "General Counsel",
+        "linkedin_url": null,
+        "source_url": "https://supabase.com/contact-us",
+        "source_type": "website"
+      },
+      {
+        "name": "Paul Copplestone",
+        "role": null,
+        "linkedin_url": null,
+        "source_url": "https://supabase.com/company",
+        "source_type": "website"
+      },
+      {
+        "name": "Ant Wilson",
+        "role": null,
+        "linkedin_url": null,
+        "source_url": "https://supabase.com/company",
+        "source_type": "website"
+      },
+      {
+        "name": "Chase Granberry",
+        "role": null,
+        "linkedin_url": null,
+        "source_url": "https://supabase.com/company",
+        "source_type": "website"
+      }
+    ],
+    "confidence_score": 1.0,
+    "pages_analyzed": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/careers",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/solutions/enterprise",
+      "https://supabase.com/pricing"
+    ],
+    "processing_status": "success",
+    "errors": [],
+    "token_usage": {
+      "input_tokens": 7452,
+      "output_tokens": 738
+    },
+    "model_name": "gemini-3.5-flash-lite",
+    "estimated_cost_usd": 0.0,
+    "cost_is_estimated": true,
+    "pages_failed": 0,
+    "processing_time_seconds": 68.16
+  },
+  {
+    "company_name": "Vapi",
+    "domain": "vapi.ai",
+    "company_overview": "Vapi provides a developer-first platform for building, testing, and deploying advanced conversational voice AI agents at scale. The company handles underlying infrastructure, orchestration, and real-time monitoring to enable businesses to launch voice agents with sub-500ms latency.",
+    "target_audience": [
+      "API developers",
+      "Enterprise engineering teams",
+      "Builders and early teams",
+      "Scaling teams in production"
+    ],
+    "contact_points": [],
+    "leadership": [
+      {
+        "name": "Jason Mitura",
+        "role": "VP of Software Development",
+        "linkedin_url": null,
+        "source_url": "https://vapi.ai/",
+        "source_type": "website"
+      },
+      {
+        "name": "Alejandro Maza",
+        "role": "Chief Product & AI Officer",
+        "linkedin_url": null,
+        "source_url": "https://vapi.ai/",
+        "source_type": "website"
+      },
+      {
+        "name": "Ana Martinez",
+        "role": "Head of Customer Experience",
+        "linkedin_url": null,
+        "source_url": "https://vapi.ai/customers/kavak",
+        "source_type": "website"
+      },
+      {
+        "name": "Martín Siniawski",
+        "role": "Co-Founder and CEO",
+        "linkedin_url": null,
+        "source_url": "https://vapi.ai/customers/rest",
+        "source_type": "website"
+      }
+    ],
+    "confidence_score": 0.85,
+    "pages_analyzed": [
+      "https://vapi.ai/",
+      "https://vapi.ai/careers",
+      "https://vapi.ai/sales",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/platform",
+      "https://vapi.ai/customers/rest",
+      "https://vapi.ai/customers/kavak"
+    ],
+    "processing_status": "success",
+    "errors": [],
+    "token_usage": {
+      "input_tokens": 7215,
+      "output_tokens": 589
+    },
+    "model_name": "gemini-3.5-flash-lite",
+    "estimated_cost_usd": 0.0,
+    "cost_is_estimated": true,
+    "pages_failed": 0,
+    "processing_time_seconds": 27.7
+  }
+]
